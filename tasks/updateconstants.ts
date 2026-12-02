@@ -1996,7 +1996,7 @@ function formatVpkHero(key: string, vpkr: any) {
   );
 
   h.move_speed = Number(vpkrh.MovementSpeed);
-  h.turn_rate = Number(vpkrh.MovementTurnRate);
+  h.turn_rate = Number(vpkrh.MovementTurnRate || baseHero.MovementTurnRate);
 
   h.cm_enabled = vpkrh.CMEnabled === "1" ? true : false;
   h.legs = Number(vpkrh.Adjectives?.Legs || baseHero.Adjectives?.Legs);
