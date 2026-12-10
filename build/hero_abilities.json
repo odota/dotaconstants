@@ -7067,7 +7067,7 @@
     ],
     "talents": [
       {
-        "name": "special_bonus_hp_regen_4",
+        "name": "special_bonus_hp_regen_4_5",
         "level": 1
       },
       {
@@ -9609,5 +9609,53 @@
         "description": "This facet doesn't do anything. Largo just arrived from the island of Velu'Mar..."
       }
     ]
+  },
+  "npc_dota_hero_bex": {
+    "abilities": [
+      "bex_cosmic_horrors",
+      "bex_eldritch_grasp",
+      "bex_shriek",
+      "bex_tendril",
+      "bex_shriek_stop",
+      "bex_howling_mass",
+      "bex_engorge",
+      "bex_madness",
+      "generic_hidden"
+    ],
+    "talents": [
+      {
+        "name": "special_bonus_unique_bex_cosmic_horrors_cooldown",
+        "level": 1
+      },
+      {
+        "name": "special_bonus_unique_bex_eldritch_grasp_radius",
+        "level": 1
+      },
+      {
+        "name": "special_bonus_unique_bex_cosmic_horrors_health",
+        "level": 2
+      },
+      {
+        "name": "special_bonus_unique_bex_howling_mass_cooldown",
+        "level": 2
+      },
+      {
+        "name": "special_bonus_unique_bex_madness_magic_resist_debuff_per_stack",
+        "level": 3
+      },
+      {
+        "name": "special_bonus_unique_bex_engorge_shield_per_hero",
+        "level": 3
+      },
+      {
+        "name": "special_bonus_unique_bex_horror_haste",
+        "level": 4
+      },
+      {
+        "name": "special_bonus_unique_bex_madness_debuff_duration",
+        "level": 4
+      }
+    ],
+    "facets": []
   }
 }

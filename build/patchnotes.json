@@ -66881,7 +66881,7 @@
       "When playing as a melee hero, Fragile health bar pips have a visual indicator to show that your attacks will do two full pips each",
       "<br>",
       "<span class=\\\"Subtitle\\\">Spell Mechanics</span>",
-      "Leashes that do not expressly pierce debuff immunity (such as Slark's Pounce) will no longer prevent movement-based abilities from being executed even if they are applied after the target becomes debuff immune",
+      "Leashes that do not expressly pierce debuff immunity (such as Slark's Pounce) will no longer prevent movement-based abilities from being executed",
       "Abilities that pierce debuff immunity no longer ignore the magic resistance provided by debuff immunity",
       "* Ancient Apparition: Ice Blast <br> * Batrider: Flaming Lasso <br> * Beastmaster: Primal Roar <br> * Clockwerk: Hookshot <br> * Dark Seer: Wall of Replica <br> * Dawnbreaker: Solar Guardian <br> * Dragon Knight: Elder Dragon Form (Corrosive Breath) <br> * Earth Spirit: Magnetize <br> * Elder Titan: Earth Splitter <br> * Faceless Void: Time Lock <br> * Huskar: Life Break <br> * Lifestealer: Infest <br> * Lone Druid: Entangle <br> * Magnus: Reverse Polarity <br> * Phoenix: Supernova <br> * Primal Beast: Pulverize <br> * Pudge: Dismember <br> * Shadow Demon: Demonic Purge <br> * Spirit Breaker: Nether Strike <br> * Treant Protector: Overgrowth <br> * Vengeful Spirit: Nether Swap <br> * Viper: Viper Strike <br> * Void Spirit: Astral Step <br> * Warlock: Chaotic Offering (Permanent Immolation)",
       "Spell Lifesteal from multiple copies of the same item now stack additively (e.g. two Voodoo Masks will provide +30%)",
@@ -66988,7 +66988,7 @@
       "Slightly rearranged the trees around Radiant Safelane Tier 1 small camp",
       "General changes",
       "Gold bounty no longer increases by 1 per cycle",
-      "Now gold bounty upgrade alternates between +1 min gold bounty and +1 max bounty every minute",
+      "Now gold bounty upgrade alternates between +1 min gold bounty and +1 max bounty every cycle",
       "XP bounty upgrade decreased from 5 to 4 per cycle",
       "<br>",
       "Neutral creeps can now walk through both Radiant and Dire defender's gates",
@@ -67026,7 +67026,7 @@
         "New Item",
         "Dropped from Tormentor on every death",
         "Use: Grand Call to Arms. Summons a wave of mega creeps on each of your lanes. The number of creeps depends on the current creep amount in a wave, but always summons at least 1 siege unit and 1 flagbearer on each lane",
-        "Global Cast Range. No Mana Cost. No cooldown",
+        "Global Cast Range. No Mana Cost. Cooldown: 30s",
         "Has 1 charge. Doesn't stack in inventory. Can be used from backpack"
       ],
       "quarterstaff": [
@@ -68176,6 +68176,7 @@
           "No longer has a scaling effect based on health",
           "Now activates at full power for 5s if you receive 400 damage from player-controlled units or Roshan over the last 7s",
           "Now has an internal 15s cooldown",
+          "Ability is added to the HUD to denote cooldown. When Aghanim's Shard is purchased, the debuff is used for the passive cooldown instead",
           "Aghanim's Shard cooldown decreased from 20s to 15s",
           "The passive and active cooldowns are independent",
           "Aghanim's Shard now also increases speed increase by 20%"
@@ -68198,7 +68199,7 @@
           "Fire's Damage decreased from 70/120/170/220 to 70/115/160/205",
           "Fire now has Cinder Dash ability",
           "Active. Vector-targeted. Can target both allies and enemies",
-          "Fire Brewling grabs the target and pulls it 400/500/600/700 in the selected direction, while dealing 50/100/150/200 damage to it if it's an enemy. Pull Duration: 0.5s. Cast Range: 150. Mana Cost: 50. Cooldown: 8s"
+          "Fire Brewling grabs the target and runs with it for 400/500/600/700 units in the selected direction, while dealing 50/100/150/200 damage to it if it's an enemy. Pull Duration: 0.5s. Cast Range: 150. Mana Cost: 50. Cooldown: 8s"
         ],
         "talents": [
           "Level 10 Talent Brewlings Base Damage decreased from +13 to +10"
@@ -68815,7 +68816,7 @@
           "Now applies Basic dispel at the end of the spell instead of a Strong one",
           "Now upgraded with Aghanim's Scepter",
           "Allows Juggernaut to attack his enemies during Blade Fury even while moving. These attacks deal 75% damage and Item Potency",
-          "Keeps attacking units even if the stop/hold command is issued and while stunned. Buildings are not automatically attacked",
+          "Keeps attacking units even if the stop/hold command is issued. Buildings are not automatically attacked",
           "If no attack command is issued, attacks the closest enemy unit first"
         ],
         "talents": [
@@ -68841,7 +68842,7 @@
         "keeper_of_the_light_will_o_wisp": [
           "Cooldown decreased from 60s to 55s",
           "Pip Health increased from 7 to 8",
-          "Ignis Faatus is no longer immune to damage from certain types of units",
+          "Ignis Fatuus is no longer immune to damage from certain types of units",
           "As a part of the comprehensive Pip Health Standardization"
         ],
         "talents": [
@@ -68865,10 +68866,10 @@
         "kez_raptor_dance": [
           "Now deals fixed damage attacks instead of spell damage. This attack triggers on hit effects but cannot cleave.",
           "Damage type changed from Pure to Physical",
-          "Base Damage increased from 40/70/100 to 40/80/120",
+          "Base Damage increased from 40/70/100 to 50/100/150",
           "Max Health Damage increased from 2.5% to 2.75/3.25/3.75%",
           "Radius decreased from 450 to 425",
-          "No longer lifesteals vs creeps"
+          "Can no longer lifesteal from creeps"
         ]
       },
       "kunkka": {
@@ -68988,7 +68989,8 @@
           "Damage Radius decreased from 700 to 600",
           "Aghanim's Shard now also applies a 3s Open Wounds effect to any enemies affected by Infest explosion",
           "This effect applies to any Infest explosion, while damage over time still applies only on creep consumption",
-          "Aghanim's Scepter can no longer target Debuff Immune enemies and no longer ignores spell reflection"
+          "Aghanim's Scepter can no longer target Debuff Immune enemies and no longer ignores spell reflection",
+          "Spell Reflection will act as a Spell Block without actually casting it back"
         ]
       },
       "lina": {
@@ -69304,7 +69306,6 @@
       },
       "nyx_assassin": {
         "general": [
-          "Base Health Regen decreased by 1.0",
           "Removed Mana Burn Innate ability"
         ],
         "nyx_assassin_scarab_metabolism": [
@@ -69320,16 +69321,11 @@
         ],
         "nyx_assassin_jolt": [
           "No longer has a component of previously dealt damage",
-          "Max Mana as Damage decreased from 25/30/35/40% to 20/25/30/35%",
           "Mana Burn Percentage increased from 9/12/15/18% to 12.5/15/17.5/20%"
-        ],
-        "nyx_assassin_vendetta": [
-          "Bonus Damage decreased from 300/400/500 to 300/380/460"
         ],
         "nyx_assassin_burrow": [
           "No longer provides 1% max health and 1% max mana restoration",
           "Now provides 3x Scarab Metabolism bonuses that are not cancelled by taking damage",
-          "Resulted value is unchanged",
           "Burrow Bonus Cast Range decreased from 500 to 400",
           "Burrow Spiked Carapace Radius decreased from 400 to 350"
         ],
@@ -70234,6 +70230,324 @@
         "talents": [
           "Level 15 Talent Thundergod's Wrath Damage decreased from +75 to +65",
           "As a part of the comprehensive Spell Power Reduction"
+        ]
+      }
+    }
+  },
+  "7_42a": {
+    "general": [
+      "Global Mechanics",
+      "Vector-targeted abilities that are reflected will now reflect in the opposite direction of the initial cast (Walrus Kick, Nightmare, and Rebound. Dead Shot already did this)",
+      "Damaging neutral creeps while under the effect of Smoke of Deceit will now make them attempt to flee"
+    ],
+    "items": {
+      "bloodslinger": [
+        "Sling Grenade Health Cost increased from 75 to 100"
+      ],
+      "skadi": [
+        "All Attributes bonus decreased from +35 to +32"
+      ],
+      "horn_of_battle": [
+        "Now correctly states that it summons Super Creeps when used, and Mega Creeps when all enemy barracks are destroyed"
+      ],
+      "safety_bubble": [
+        "Bubbled Up damage taken by barrier on illusions now is amplified by the illusion's incoming damage taken percentage"
+      ]
+    },
+    "heroes": {
+      "misc": [
+        "Eggstremism Fuse Duration increased from 2s to 2.5s",
+        "Now Lone Druid drops Everlasting items (Divine Rapier, Gem of True Sight) before his spirit is stored with the Spirit Bear"
+      ],
+      "abaddon": {
+        "abaddon_withering_mist": [
+          "Max Health Restoration Reduction decreased from 40% + 1% per level to 35% + 1% per level"
+        ],
+        "abaddon_aphotic_shield": [
+          "Cooldown increased from 12/10/8/6s to 13/11/9/7s"
+        ],
+        "talents": [
+          "Level 10 Talent Curse of Avernus DPS decreased from +25 to +20"
+        ]
+      },
+      "beastmaster": {
+        "beastmaster_summon_thunderhide": [
+          "Thunderhide Base Health decreased from 2200 to 2100",
+          "Thunderhide Base Magic Resistance decreased from 35% to 30%",
+          "Slam Slow Duration decreased from 4s (3s for heroes) to 2s"
+        ]
+      },
+      "brewmaster": {
+        "brewmaster_thunder_clap": [
+          "Movement Slow rescaled from 15/30/45/60% to 20/30/40/50%",
+          "Attack Slow rescaled from 15/30/45/60 to 20/30/40/50"
+        ]
+      },
+      "bristleback": {
+        "general": [
+          "Base Intelligence increased from 14 to 15"
+        ],
+        "talents": [
+          "Level 25 Talent Bristleback Damage Threshold Reduction increased from 30 to 35"
+        ]
+      },
+      "broodmother": {
+        "broodmother_spawn_spiderlings": [
+          "Mana cost increased from 100 to 100/125/150"
+        ]
+      },
+      "centaur": {
+        "talents": [
+          "Level 10 Talent Health Regen increased from +4 to +4.5",
+          "Level 20 Talent Stampede Cooldown Reduction increased from 25s to 30s"
+        ]
+      },
+      "chaos_knight": {
+        "chaos_knight_armageddon": [
+          "Now is refreshed on Phantasm cast",
+          "Now can be used only once per Phantasm cast"
+        ]
+      },
+      "dazzle": {
+        "general": [
+          "Base Intelligence reduced from 25 to 23",
+          "Damage at level 1 decreased from 47-53 to 46-52"
+        ],
+        "dazzle_nothl_projection": [
+          "Aghanim's Shard bonus cast range and leash range decreased from 250/500 to 200/450"
+        ],
+        "dazzle_nothl_projection_info": [
+          "Total Cast Range: from 700 to 650; Total Leash Range: from 2100 to 2050"
+        ],
+        "talents": [
+          "Level 10 Talent Shadow Wave Cast Range decreased from +125 to +100"
+        ]
+      },
+      "enigma": {
+        "talents": [
+          "Level 20 Talent Eidolon Damage decreased from +30 to +25"
+        ]
+      },
+      "faceless_void": {
+        "faceless_void_time_dilation": [
+          "Bonus DPS per Stack increased from 6/8/10/12 to 9/10/11/12"
+        ]
+      },
+      "grimstroke": {
+        "grimstroke_dark_artistry": [
+          "Base Damage rescaled from 100/160/220/280 to 110/160/210/260"
+        ],
+        "grimstroke_soul_chain": [
+          "Cast Range rescaled from 700/800/900 to 800"
+        ],
+        "grimstroke_dark_portrait": [
+          "Illusion Bonus Movespeed decreased from 30% to 25%"
+        ]
+      },
+      "gyrocopter": {
+        "gyrocopter_flak_cannon": [
+          "Cooldown decreased from 25s to 24s"
+        ]
+      },
+      "huskar": {
+        "huskar_burning_spear": [
+          "Max Health Burn increased from 0.5% to 0.6%"
+        ],
+        "huskar_life_break": [
+          "Cooldown decreased from 16/14/12s to 15/13/11s",
+          "Magic Resistance while leaping increased from 60% to 80%"
+        ]
+      },
+      "juggernaut": {
+        "juggernaut_bladeform": [
+          "Max Stacks increased from 10 to 12"
+        ],
+        "juggernaut_healing_ward": [
+          "Mana Cost decreased from 120 to 110"
+        ]
+      },
+      "kez": {
+        "general": [
+          "Base Intelligence decreased from 20 to 18",
+          "Intelligence gain increased from 1.7 to 1.9"
+        ],
+        "kez_talon_toss": [
+          "Damage increased from 60/120/180/240 to 80/140/200/260"
+        ]
+      },
+      "largo": {
+        "largo_amphibian_rhapsody": [
+          "Max Stacks rescaled from 5 to 4/5/6"
+        ]
+      },
+      "lina": {
+        "general": [
+          "Base Strength increased from 20 to 21",
+          "Agility gain increased from 2.4 to 2.6"
+        ],
+        "lina_flame_cloak": [
+          "Magic Resistance increased from 35% to 40%",
+          "Duration increased from 7s to 8s"
+        ]
+      },
+      "lone_druid": {
+        "general": [
+          "Moving Aghanim's Scepter from Lone Druid to Spirit Bear and vice versa puts the item on a 6s cooldown, preventing it from being used"
+        ]
+      },
+      "lycan": {
+        "lycan_pack_hunter": [
+          "Now marks can only be applied by Lycan's units within 1200 units of him",
+          "Still benefit from attacking marked units even outside of this radius",
+          "Can now be dispelled"
+        ]
+      },
+      "medusa": {
+        "medusa_stone_gaze": [
+          "Duration decreased from 5/5.5/6s to 4.5/5/5.5s"
+        ]
+      },
+      "meepo": {
+        "general": [
+          "Base Movement Speed decreased from 310 to 305",
+          "Agility gain decreased from 2.1 to 2.0"
+        ],
+        "meepo_divided_we_stand": [
+          "Experience penalty time increased from 5s to 10s"
+        ]
+      },
+      "morphling": {
+        "morphling_replicate": [
+          "No longer allows Morphling to Multicast when morphed into Ogre Magi"
+        ],
+        "general": [
+          "Aghanim's Scepter no longer triggers additional casts on certain abilities",
+          "Chen's Holy Persuasion",
+          "Enchantress' Enchant",
+          "Phantom Assassin's Phantom Strike",
+          "Snapfire's Gobble Up",
+          "Spirit Breaker's Charge of Darkness",
+          "Spirit Breaker's Planar Pocket",
+          "Underlord’s Fiend’s Gate Portal"
+        ]
+      },
+      "naga_siren": {
+        "naga_siren_eelskin": [
+          "Evasion per Naga increased from 4% + 0.1% per level to 5% + 0.1% per level",
+          "Radius increased from 900 to 1200"
+        ]
+      },
+      "furion": {
+        "talents": [
+          "Level 10 Talent Wrath of Nature Base Damage increased from +25 to +30"
+        ]
+      },
+      "necrolyte": {
+        "necrolyte_reapers_scythe": [
+          "Cooldown decreased from 100s to 95s"
+        ]
+      },
+      "omniknight": {
+        "general": [
+          "Agility Gain decreased from 1.7 to 1.5"
+        ]
+      },
+      "phantom_assassin": {
+        "phantom_assassin_stifling_dagger": [
+          "Attack Damage decreased from 30/45/60/75% to 25/40/55/70%"
+        ],
+        "phantom_assassin_phantom_strike": [
+          "Bonus Attack Speed decreased from 80/120/160/200 to 75/100/125/150"
+        ]
+      },
+      "phantom_lancer": {
+        "phantom_lancer_illusory_armaments": [
+          "Damage decreased from 17% + 2% per 3 levels to 15% + 2% per 3 levels"
+        ]
+      },
+      "primal_beast": {
+        "primal_beast_colossal": [
+          "Slow Resistance per 100 Max Health decreased from 1% to 0.75%"
+        ]
+      },
+      "riki": {
+        "general": [
+          "Base Agility decreased from 30 to 26",
+          "Damage at level 1 decreased from 52-56 to 48-52"
+        ],
+        "riki_smoke_screen": [
+          "Cooldown increased from 15/14/13/12s to 16/15/14/13s"
+        ],
+        "riki_backstab": [
+          "Bonus XP Hero Kill decreased from 130/260/390 to 100/200/300",
+          "Bonus XP Assist decreased from 100 to 50"
+        ]
+      },
+      "sand_king": {
+        "sandking_burrowstrike": [
+          "Aghanim's Scepter Stinger damage decreased from 75% to 70%"
+        ]
+      },
+      "shadow_demon": {
+        "shadow_demon_disruption": [
+          "Bonus Base Damage decreased from 20/35/50/65 to 15/30/45/60"
+        ]
+      },
+      "shadow_shaman": {
+        "shadow_shaman_shackles": [
+          "Cooldown increased from 14/13/12/11s to 15/14/13/12s"
+        ]
+      },
+      "snapfire": {
+        "snapfire_firesnap_cookie": [
+          "Cooldown decreased from 18/17/16/15s to 17/16/15/14s"
+        ],
+        "snapfire_lil_shredder": [
+          "Mana Cost decreased from 70/80/90/100 to 60/65/70/75"
+        ]
+      },
+      "sven": {
+        "sven_wrath_of_god": [
+          "Damage per Strength rescaled from 0.08 + 0.02 per level to 0.15 + 0.01 per level"
+        ],
+        "sven_wrath_of_god_info": [
+          "From 0.1-0.68 to 0.16-0.45"
+        ],
+        "sven_gods_strength": [
+          "Slow Resistance decreased from 40% to 30%"
+        ]
+      },
+      "shredder": {
+        "general": [
+          "Attacks that miss Timbersaw (due to evasion, blindness, or uphill disadvantage) now provide Reactive Armor stacks"
+        ]
+      },
+      "troll_warlord": {
+        "troll_warlord_berserkers_rage": [
+          "Bonus Move Speed decreased from 15/25/35/45 to 15/20/25/30"
+        ],
+        "troll_warlord_battle_trance": [
+          "Movement Speed Bonus decreased from 35% to 30%"
+        ]
+      },
+      "visage": {
+        "general": [
+          "Intelligence gain decreased from 2.9 to 2.6",
+          "Damage gain per level decreased from 3.1 to 3.0"
+        ],
+        "visage_silent_as_the_grave": [
+          "Cooldown increased from 45.75s - 0.75s per level to 45.5s - 0.5s per level"
+        ],
+        "visage_silent_as_the_grave_info": [
+          "From 45-23.25s to 45-30.5s"
+        ]
+      },
+      "skeleton_king": {
+        "general": [
+          "Agility gain decreased from 1.7 to 1.5"
+        ],
+        "skeleton_king_bone_guard": [
+          "Mana Cost increased from 70/80/90/100 to 70/85/100/115"
         ]
       }
     }
